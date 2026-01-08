@@ -1,0 +1,11 @@
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.AssemblyInfo.cs
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\bin\Debug\net10.0\BanqueBdio.deps.json
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\bin\Debug\net10.0\BanqueBdio.dll
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\bin\Debug\net10.0\BanqueBdio.pdb
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.dll
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\refint\BanqueBdio.dll
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\BanqueBdio.pdb
+C:\Users\HP\Documents\Tp_banque\BanqueBdio\obj\Debug\net10.0\ref\BanqueBdio.dll
